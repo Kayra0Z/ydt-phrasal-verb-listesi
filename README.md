@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://github.com/Kayra0Z/ydt-phrasal-verb-listesi/releases"><img src="https://img.shields.io/github/downloads/Kayra0Z/ydt-phrasal-verb-listesi/total.svg?label=%C4%B0ndirme" alt="Toplam indirme sayısı"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://img.shields.io/badge/Lisans-GPLv3-blue.svg" alt="Lisans: GPLv3"></a>
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr"><img src="https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-blue.svg" alt="Lisans: CC BY-SA 4.0"></a>
 </p>
 
 Bu repo, YDT ve YDS'ye hazırlananlar için **160 phrasal verb'lük ücretsiz bir liste** içerir: EnglishAFL YDT ve YDS Phrasal Verb Listesi. 2018–2026 arasındaki tüm YDT ve YDS sınavlarında (28 sınav: 9 YDT, 19 YDS) phrasal verb sorularının şıklarında çıkan **129 phrasal verb'ün tamamı** ve okuma parçalarında en sık geçen 31 phrasal verb var. Her birinin Türkçe anlamı, tek kelimelik karşılığı (carry out = conduct), her anlamın altında bir örnek cümle, kaç sınavda geçtiği ve kaç soruda şık olarak çıktığı yazar.
@@ -20,7 +20,7 @@ Hazırlayan: Kayra Y. · [EnglishAFL](https://englishafl.site) · [Telegram kana
 
 ## In English
 
-A free list of the 160 phrasal verbs that matter for the YDT, YDS and YÖKDİL English exams in Turkey. It contains all 129 phrasal verbs that appeared as answer options in the phrasal verb questions of the 28 YDT and YDS papers from 2018 to 2026, plus the 31 that came up most often in the reading passages. Each entry has its Turkish meaning, a one-word English equivalent (carry out = conduct), an example sentence, how many exams it appeared in and how many times it was an answer option. It comes as a PDF, TXT, CSV and an Anki deck, licensed under GPLv3. The searchable list is at [englishafl.site/sayfalar/ydt-phrasal-verb-listesi](https://englishafl.site/sayfalar/ydt-phrasal-verb-listesi/).
+A free list of the 160 phrasal verbs that matter for the YDT, YDS and YÖKDİL English exams in Turkey. It contains all 129 phrasal verbs that appeared as answer options in the phrasal verb questions of the 28 YDT and YDS papers from 2018 to 2026, plus the 31 that came up most often in the reading passages. Each entry has its Turkish meaning, a one-word English equivalent (carry out = conduct), an example sentence, how many exams it appeared in and how many times it was an answer option. It comes as a PDF, TXT, CSV and an Anki deck, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The searchable list is at [englishafl.site/sayfalar/ydt-phrasal-verb-listesi](https://englishafl.site/sayfalar/ydt-phrasal-verb-listesi/).
 
 ## Liste hakkında
 
@@ -69,7 +69,11 @@ Okuma kaynakları ve Anki hakkında bilgiler [Telegram kanalımda](https://t.me/
 
 ## Ek bilgiler
 
-Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekli paylaşımlar için (sosyal medya gönderileri, ticari amaçlar vb.) bana ulaşıp listeyi kullanacağınızı bildirin. İzin için bir şartım yok, sadece kimlerin paylaştığını bilmek istiyorum.
+Dosyaları arkadaşlarınızla istediğiniz gibi paylaşabilirsiniz. Daha büyük ölçekte paylaşırsanız (sosyal medya gönderileri, ticari amaçlar vb.) bana haber verirseniz sevinirim. Şart değil, sadece kimlerin paylaştığını bilmek istiyorum.
+
+## Lisans
+
+Liste [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr) ile paylaşılıyor. Kaynak olarak EnglishAFL'i (englishafl.site) ve lisansı belirterek dosyaları kopyalayabilir, basıp dağıtabilir ve değiştirebilirsiniz. Değiştirdiğiniz bir sürümü paylaşırken neyi değiştirdiğinizi yazın ve aynı lisansı kullanın.
 
 ## İletişim
 
